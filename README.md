@@ -1,5 +1,7 @@
 # Неделя 15 · Solana Demo Day · РК2
 
+**Сайт (devnet):** https://turauly.github.io/solana-week-14/ · RPC-дашборд: https://turauly.github.io/solana-week-14/dashboard.html
+
 Публичная презентация Liquidity Vault: 5–7 минут, главное — **живая демонстрация**.
 
 - **Сценарий выступления, live demo по шагам, подготовка и ответы на вопросы жюри:** [`DEMO.md`](DEMO.md)
